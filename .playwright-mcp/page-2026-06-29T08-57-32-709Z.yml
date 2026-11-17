@@ -1,0 +1,335 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - link "Skip to content" [ref=e4] [cursor=pointer]:
+        - /url: "#start-of-content"
+      - banner [ref=e6]:
+        - heading "Navigation Menu" [level=2] [ref=e7]
+        - generic [ref=e9]:
+          - button "Toggle navigation" [ref=e11] [cursor=pointer]
+          - link "Homepage" [ref=e17] [cursor=pointer]:
+            - /url: /
+            - img [ref=e18]
+          - generic [ref=e20]:
+            - link "Sign in" [ref=e21] [cursor=pointer]:
+              - /url: /login?return_to=https%3A%2F%2Fgithub.com%2FNousResearch%2Fhermes-agent-self-evolution%2Fblob%2Fmain%2FREADME.md
+            - button "Appearance settings" [disabled] [ref=e24]:
+              - img
+    - main [ref=e28]:
+      - generic [ref=e29]:
+        - generic [ref=e30]:
+          - generic [ref=e32]:
+            - img [ref=e33]
+            - link "NousResearch" [ref=e36] [cursor=pointer]:
+              - /url: /NousResearch
+            - generic [ref=e37]: /
+            - strong [ref=e38]:
+              - link "hermes-agent-self-evolution" [ref=e39] [cursor=pointer]:
+                - /url: /NousResearch/hermes-agent-self-evolution
+            - generic [ref=e40]: Public
+          - generic [ref=e41]:
+            - list:
+              - listitem [ref=e42]:
+                - link "You must be signed in to change notification settings" [ref=e43] [cursor=pointer]:
+                  - /url: /login?return_to=%2FNousResearch%2Fhermes-agent-self-evolution
+                  - img [ref=e44]
+                  - text: Notifications
+              - listitem [ref=e46]:
+                - link "Fork 501" [ref=e47] [cursor=pointer]:
+                  - /url: /login?return_to=%2FNousResearch%2Fhermes-agent-self-evolution
+                  - img [ref=e48]
+                  - text: Fork
+                  - generic "501" [ref=e50]
+              - listitem [ref=e51]:
+                - link "You must be signed in to star a repository" [ref=e53] [cursor=pointer]:
+                  - /url: /login?return_to=%2FNousResearch%2Fhermes-agent-self-evolution
+                  - img [ref=e54]
+                  - text: Star
+                  - generic "4400 users starred this repository" [ref=e56]: 4.4k
+        - navigation "Repository" [ref=e57]:
+          - list [ref=e58]:
+            - listitem [ref=e59]:
+              - link "Code" [ref=e60] [cursor=pointer]:
+                - /url: /NousResearch/hermes-agent-self-evolution
+                - img [ref=e61]
+                - generic [ref=e63]: Code
+            - listitem [ref=e64]:
+              - link "Issues 22" [ref=e65] [cursor=pointer]:
+                - /url: /NousResearch/hermes-agent-self-evolution/issues
+                - img [ref=e66]
+                - generic [ref=e69]: Issues
+                - generic "22" [ref=e70]
+            - listitem [ref=e71]:
+              - link "Pull requests 71" [ref=e72] [cursor=pointer]:
+                - /url: /NousResearch/hermes-agent-self-evolution/pulls
+                - img [ref=e73]
+                - generic [ref=e75]: Pull requests
+                - generic "71" [ref=e76]
+            - listitem [ref=e77]:
+              - link "Actions" [ref=e78] [cursor=pointer]:
+                - /url: /NousResearch/hermes-agent-self-evolution/actions
+                - img [ref=e79]
+                - generic [ref=e81]: Actions
+            - listitem [ref=e82]:
+              - link "Projects" [ref=e83] [cursor=pointer]:
+                - /url: /NousResearch/hermes-agent-self-evolution/projects
+                - img [ref=e84]
+                - generic [ref=e86]: Projects
+            - listitem [ref=e87]
+            - listitem [ref=e88]
+          - button "Additional navigation options" [ref=e92] [cursor=pointer]:
+            - img
+      - generic [ref=e103]:
+        - generic [ref=e107]:
+          - generic [ref=e108]:
+            - heading "Expand file tree" [level=2] [ref=e110]:
+              - button "Expand file tree" [ref=e111] [cursor=pointer]:
+                - img [ref=e112]
+            - button "main branch" [ref=e116] [cursor=pointer]:
+              - generic [ref=e117]:
+                - generic [ref=e119]:
+                  - img [ref=e121]
+                  - generic [ref=e124]: main
+                - generic:
+                  - img
+            - generic [ref=e126]:
+              - navigation "Breadcrumbs" [ref=e127]:
+                - heading "Breadcrumbs" [level=2] [ref=e128]
+                - list [ref=e129]:
+                  - listitem [ref=e130]:
+                    - link "hermes-agent-self-evolution" [ref=e131] [cursor=pointer]:
+                      - /url: /NousResearch/hermes-agent-self-evolution/tree/main
+              - generic [ref=e132]:
+                - text: /
+                - heading "README.md" [level=1] [ref=e133]
+              - button "Copy path" [ref=e134] [cursor=pointer]:
+                - img [ref=e135]
+          - generic [ref=e140]:
+            - generic [ref=e143]:
+              - img [ref=e145]
+              - combobox "Go to file" [ref=e147]
+            - button "More file actions" [ref=e148] [cursor=pointer]:
+              - img [ref=e149]
+        - generic [ref=e151]:
+          - generic [ref=e153]:
+            - heading "Latest commit" [level=2] [ref=e154]
+            - generic [ref=e155]:
+              - generic [ref=e156]:
+                - generic [ref=e158]:
+                  - img "tjp2021" [ref=e159]
+                  - img "claude" [ref=e160]
+                - link "commits by tjp2021" [ref=e162] [cursor=pointer]:
+                  - /url: /NousResearch/hermes-agent-self-evolution/commits?author=tjp2021
+                  - text: tjp2021
+                - generic [ref=e163]: and
+                - link "commits by claude" [ref=e165] [cursor=pointer]:
+                  - /url: /NousResearch/hermes-agent-self-evolution/commits?author=claude
+                  - text: claude
+              - generic [ref=e166]:
+                - generic [ref=e168]:
+                  - 'link "feat: external session importers for Claude Code, Copilot, and Hermes (" [ref=e169] [cursor=pointer]':
+                    - /url: /NousResearch/hermes-agent-self-evolution/commit/3fb26f16b54726b186587892968ee3e8fccc8310
+                  - link "…" [ref=e170] [cursor=pointer]:
+                    - /url: https://github.com/NousResearch/hermes-agent-self-evolution/pull/2
+                - button "Open commit details" [ref=e171] [cursor=pointer]:
+                  - img [ref=e172]
+            - generic [ref=e174]:
+              - generic [ref=e176]:
+                - link "Commit 3fb26f1" [ref=e177] [cursor=pointer]:
+                  - /url: /NousResearch/hermes-agent-self-evolution/commit/3fb26f16b54726b186587892968ee3e8fccc8310
+                  - text: 3fb26f1
+                - text: ·
+                - generic "Mar 29, 2026, 11:07 AM EDT" [ref=e178]: Mar 29, 20263 months ago
+              - generic [ref=e179]:
+                - heading "History" [level=2] [ref=e180]
+                - link "View commit history for this file." [ref=e182] [cursor=pointer]:
+                  - /url: /NousResearch/hermes-agent-self-evolution/commits/main/README.md
+                  - generic [ref=e183]:
+                    - generic:
+                      - img
+          - generic [ref=e185]:
+            - generic "3.48 KB" [ref=e189]: 84 lines (63 loc) · 3.48 KB
+            - generic [ref=e191]:
+              - heading "File metadata and controls" [level=2] [ref=e192]
+              - list "File view" [ref=e194]:
+                - listitem [ref=e195]:
+                  - button "Preview" [ref=e196] [cursor=pointer]:
+                    - generic [ref=e198]: Preview
+                - listitem [ref=e199]:
+                  - button "Code" [ref=e200] [cursor=pointer]:
+                    - generic [ref=e202]: Code
+                - listitem [ref=e203]:
+                  - button "Blame" [ref=e204] [cursor=pointer]:
+                    - generic [ref=e206]: Blame
+              - generic [ref=e207]:
+                - generic [ref=e209]:
+                  - link "Raw" [ref=e211] [cursor=pointer]:
+                    - /url: https://github.com/NousResearch/hermes-agent-self-evolution/raw/refs/heads/main/README.md
+                    - generic [ref=e213]: Raw
+                  - button "Copy raw file" [ref=e215] [cursor=pointer]:
+                    - img [ref=e216]
+                  - button "Download raw file" [ref=e220] [cursor=pointer]:
+                    - img [ref=e221]
+                - button "Outline" [ref=e224] [cursor=pointer]:
+                  - img [ref=e225]
+            - region [ref=e228]:
+              - article [ref=e230]:
+                - generic [ref=e231]:
+                  - heading "🧬 Hermes Agent Self-Evolution" [level=1] [ref=e232]
+                  - 'link "Permalink: 🧬 Hermes Agent Self-Evolution" [ref=e233] [cursor=pointer]':
+                    - /url: "#-hermes-agent-self-evolution"
+                    - img [ref=e234]
+                - paragraph [ref=e236]:
+                  - strong [ref=e237]:
+                    - text: Evolutionary self-improvement for
+                    - link "Hermes Agent" [ref=e238] [cursor=pointer]:
+                      - /url: https://github.com/NousResearch/hermes-agent
+                    - text: .
+                - paragraph [ref=e239]: Hermes Agent Self-Evolution uses DSPy + GEPA (Genetic-Pareto Prompt Evolution) to automatically evolve and optimize Hermes Agent's skills, tool descriptions, system prompts, and code — producing measurably better versions through reflective evolutionary search.
+                - paragraph [ref=e240]:
+                  - strong [ref=e241]: No GPU training required.
+                  - text: Everything operates via API calls — mutating text, evaluating results, and selecting the best variants. ~$2-10 per optimization run.
+                - generic [ref=e242]:
+                  - heading "How It Works" [level=2] [ref=e243]
+                  - 'link "Permalink: How It Works" [ref=e244] [cursor=pointer]':
+                    - /url: "#how-it-works"
+                    - img [ref=e245]
+                - generic [ref=e247]:
+                  - code [ref=e249]: Read current skill/prompt/tool ──► Generate eval dataset │ ▼ GEPA Optimizer ◄── Execution traces │ ▲ ▼ │ Candidate variants ──► Evaluate │ Constraint gates (tests, size limits, benchmarks) │ ▼ Best variant ──► PR against hermes-agent
+                  - button "Copy code to clipboard" [ref=e251] [cursor=pointer]:
+                    - img [ref=e252]
+                - paragraph [ref=e255]:
+                  - text: GEPA reads execution traces to understand
+                  - emphasis [ref=e256]: why
+                  - text: things fail (not just that they failed), then proposes targeted improvements. ICLR 2026 Oral, MIT licensed.
+                - generic [ref=e257]:
+                  - heading "Quick Start" [level=2] [ref=e258]
+                  - 'link "Permalink: Quick Start" [ref=e259] [cursor=pointer]':
+                    - /url: "#quick-start"
+                    - img [ref=e260]
+                - generic [ref=e262]:
+                  - generic [ref=e263]:
+                    - generic [ref=e264]: "# Install"
+                    - text: git clone https://github.com/NousResearch/hermes-agent-self-evolution.git cd hermes-agent-self-evolution pip install -e
+                    - generic [ref=e265]: "\".[dev]\""
+                    - generic [ref=e266]: "# Point at your hermes-agent repo"
+                    - text: export HERMES_AGENT_REPO=~/.hermes/hermes-agent
+                    - generic [ref=e267]: "# Evolve a skill (synthetic eval data)"
+                    - text: python -m evolution.skills.evolve_skill \ --skill github-code-review \ --iterations 10 \ --eval-source synthetic
+                    - generic [ref=e268]: "# Or use real session history from Claude Code, Copilot, and Hermes"
+                    - text: python -m evolution.skills.evolve_skill \ --skill github-code-review \ --iterations 10 \ --eval-source sessiondb
+                  - button "Copy code to clipboard" [ref=e270] [cursor=pointer]:
+                    - img [ref=e271]
+                - generic [ref=e274]:
+                  - heading "What It Optimizes" [level=2] [ref=e275]
+                  - 'link "Permalink: What It Optimizes" [ref=e276] [cursor=pointer]':
+                    - /url: "#what-it-optimizes"
+                    - img [ref=e277]
+                - table [ref=e280]:
+                  - rowgroup [ref=e281]:
+                    - row "Phase Target Engine Status" [ref=e282]:
+                      - columnheader "Phase" [ref=e283]
+                      - columnheader "Target" [ref=e284]
+                      - columnheader "Engine" [ref=e285]
+                      - columnheader "Status" [ref=e286]
+                  - rowgroup [ref=e287]:
+                    - row "Phase 1 Skill files (SKILL.md) DSPy + GEPA ✅ Implemented" [ref=e288]:
+                      - cell "Phase 1" [ref=e289]:
+                        - strong [ref=e290]: Phase 1
+                      - cell "Skill files (SKILL.md)" [ref=e291]
+                      - cell "DSPy + GEPA" [ref=e292]
+                      - cell "✅ Implemented" [ref=e293]
+                    - row "Phase 2 Tool descriptions DSPy + GEPA 🔲 Planned" [ref=e294]:
+                      - cell "Phase 2" [ref=e295]:
+                        - strong [ref=e296]: Phase 2
+                      - cell "Tool descriptions" [ref=e297]
+                      - cell "DSPy + GEPA" [ref=e298]
+                      - cell "🔲 Planned" [ref=e299]
+                    - row "Phase 3 System prompt sections DSPy + GEPA 🔲 Planned" [ref=e300]:
+                      - cell "Phase 3" [ref=e301]:
+                        - strong [ref=e302]: Phase 3
+                      - cell "System prompt sections" [ref=e303]
+                      - cell "DSPy + GEPA" [ref=e304]
+                      - cell "🔲 Planned" [ref=e305]
+                    - row "Phase 4 Tool implementation code Darwinian Evolver 🔲 Planned" [ref=e306]:
+                      - cell "Phase 4" [ref=e307]:
+                        - strong [ref=e308]: Phase 4
+                      - cell "Tool implementation code" [ref=e309]
+                      - cell "Darwinian Evolver" [ref=e310]
+                      - cell "🔲 Planned" [ref=e311]
+                    - row "Phase 5 Continuous improvement loop Automated pipeline 🔲 Planned" [ref=e312]:
+                      - cell "Phase 5" [ref=e313]:
+                        - strong [ref=e314]: Phase 5
+                      - cell "Continuous improvement loop" [ref=e315]
+                      - cell "Automated pipeline" [ref=e316]
+                      - cell "🔲 Planned" [ref=e317]
+                - generic [ref=e318]:
+                  - heading "Engines" [level=2] [ref=e319]
+                  - 'link "Permalink: Engines" [ref=e320] [cursor=pointer]':
+                    - /url: "#engines"
+                    - img [ref=e321]
+                - table [ref=e324]:
+                  - rowgroup [ref=e325]:
+                    - row "Engine What It Does License" [ref=e326]:
+                      - columnheader "Engine" [ref=e327]
+                      - columnheader "What It Does" [ref=e328]
+                      - columnheader "License" [ref=e329]
+                  - rowgroup [ref=e330]:
+                    - row "DSPy + GEPA Reflective prompt evolution — reads execution traces, proposes targeted mutations MIT" [ref=e331]:
+                      - cell "DSPy + GEPA" [ref=e332]:
+                        - strong [ref=e333]:
+                          - link "DSPy" [ref=e334] [cursor=pointer]:
+                            - /url: https://github.com/stanfordnlp/dspy
+                          - text: +
+                          - link "GEPA" [ref=e335] [cursor=pointer]:
+                            - /url: https://github.com/gepa-ai/gepa
+                      - cell "Reflective prompt evolution — reads execution traces, proposes targeted mutations" [ref=e336]
+                      - cell "MIT" [ref=e337]
+                    - row "Darwinian Evolver Code evolution with Git-based organisms AGPL v3 (external CLI only)" [ref=e338]:
+                      - cell "Darwinian Evolver" [ref=e339]:
+                        - strong [ref=e340]:
+                          - link "Darwinian Evolver" [ref=e341] [cursor=pointer]:
+                            - /url: https://github.com/imbue-ai/darwinian_evolver
+                      - cell "Code evolution with Git-based organisms" [ref=e342]
+                      - cell "AGPL v3 (external CLI only)" [ref=e343]
+                - generic [ref=e344]:
+                  - heading "Guardrails" [level=2] [ref=e345]
+                  - 'link "Permalink: Guardrails" [ref=e346] [cursor=pointer]':
+                    - /url: "#guardrails"
+                    - img [ref=e347]
+                - paragraph [ref=e349]: "Every evolved variant must pass:"
+                - list [ref=e350]:
+                  - listitem [ref=e351]:
+                    - strong [ref=e352]: Full test suite
+                    - text: —
+                    - code [ref=e353]: pytest tests/ -q
+                    - text: must pass 100%
+                  - listitem [ref=e354]:
+                    - strong [ref=e355]: Size limits
+                    - text: — Skills ≤15KB, tool descriptions ≤500 chars
+                  - listitem [ref=e356]:
+                    - strong [ref=e357]: Caching compatibility
+                    - text: — No mid-conversation changes
+                  - listitem [ref=e358]:
+                    - strong [ref=e359]: Semantic preservation
+                    - text: — Must not drift from original purpose
+                  - listitem [ref=e360]:
+                    - strong [ref=e361]: PR review
+                    - text: — All changes go through human review, never direct commit
+                - generic [ref=e362]:
+                  - heading "Full Plan" [level=2] [ref=e363]
+                  - 'link "Permalink: Full Plan" [ref=e364] [cursor=pointer]':
+                    - /url: "#full-plan"
+                    - img [ref=e365]
+                - paragraph [ref=e367]:
+                  - text: See
+                  - link "PLAN.md" [ref=e368] [cursor=pointer]:
+                    - /url: /NousResearch/hermes-agent-self-evolution/blob/main/PLAN.md
+                  - text: for the complete architecture, evaluation data strategy, constraints, benchmarks integration, and phased timeline.
+                - generic [ref=e369]:
+                  - heading "License" [level=2] [ref=e370]
+                  - 'link "Permalink: License" [ref=e371] [cursor=pointer]':
+                    - /url: "#license"
+                    - img [ref=e372]
+                - paragraph [ref=e374]: MIT — © 2026 Nous Research
+  - alert [ref=e378]
