@@ -317,7 +317,7 @@ async function harvestAwwwards(ctx, tag, text, n) {
 await mkdir(join(outDir, 'shots'), { recursive: true });
 // GR20: GPU (d3d11) by default; HEADLESS_GL=swiftshader restores the old CPU arguments
 // (the pre-GR20 launch passed no arguments, so the SwiftShader path passes none).
-const GL_ARGS = process.env.HEADLESS_GL === 'swiftshader' ? [] :
+const GL_ARGS = (process.env.HEADLESS_GL || '').toLowerCase() === 'swiftshader' ? [] :
   ['--use-angle=d3d11', '--enable-gpu', '--ignore-gpu-blocklist'];
 const browser = await chromium.launch({ headless: true, args: GL_ARGS });
 const ctx = await browser.newContext({ userAgent: UA, viewport: { width, height: 900 }, ignoreHTTPSErrors: true });
