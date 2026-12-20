@@ -5,7 +5,10 @@ import { dirname, join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 import { LINE_ENDS } from "./line-ends.mjs";
 
-if (typeof WebSocket === "undefined" && !process.execArgv.includes("--experimental-websocket")) {
+// GR20: GPU (d3d11) by default; HEADLESS_GL=swiftshader restores the old CPU arguments.
+const GL_ARGS = String(process.env.HEADLESS_GL||'').toLowerCase()==='swiftshader' ? ["--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"] : ["--use-angle=d3d11", "--enable-gpu", "--ignore-gpu-blocklist"];
+
+if (typeof WebSocket === "undefined" &&!process.execArgv.includes("--experimental-websocket")) {
   const child = spawn(process.execPath, ["--experimental-websocket", ...process.argv.slice(1)], { stdio: "inherit" });
   child.on("exit", (code) => process.exit(code ?? 1));
 } else {
@@ -122,7 +125,7 @@ async function main() {
     process.exit(1);
   }
   const profile = mkdtempSync(join(tmpdir(), "iso-drive-"));
-  const chrome = spawn(binary, ["--headless=new", "--remote-debugging-port=0", `--user-data-dir=${profile}`, "--no-first-run", "--no-default-browser-check", "--hide-scrollbars", "--allow-file-access-from-files", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist", "about:blank"]);
+  const chrome = spawn(binary, ["--headless=new", "--remote-debugging-port=0", `--user-data-dir=${profile}`, "--no-first-run", "--no-default-browser-check", "--hide-scrollbars", "--allow-file-access-from-files", ...GL_ARGS, "about:blank"]);
   const port = await new Promise((done, fail) => {
     let text = "";
     const timer = setTimeout(() => fail(new Error("Chrome did not start")), 20000);

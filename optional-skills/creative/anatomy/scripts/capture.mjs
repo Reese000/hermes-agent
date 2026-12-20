@@ -4,7 +4,10 @@ import { homedir, tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 
-if (typeof WebSocket === "undefined" && !process.execArgv.includes("--experimental-websocket")) {
+// GR20: GPU (d3d11) by default; HEADLESS_GL=swiftshader restores the old CPU arguments.
+const GL_ARGS = String(process.env.HEADLESS_GL||'').toLowerCase()==='swiftshader' ? ["--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"] : ["--use-angle=d3d11", "--enable-gpu", "--ignore-gpu-blocklist"];
+
+if (typeof WebSocket === "undefined" &&!process.execArgv.includes("--experimental-websocket")) {
   const child = spawn(process.execPath, ["--experimental-websocket", ...process.argv.slice(1)], { stdio: "inherit" });
   child.on("exit", (code) => process.exit(code ?? 1));
 } else {
@@ -119,8 +122,7 @@ async function main() {
     "--no-default-browser-check",
     "--hide-scrollbars",
     "--allow-file-access-from-files",
-    "--enable-unsafe-swiftshader",
-    "--ignore-gpu-blocklist",
+    ...GL_ARGS,
     "about:blank",
   ]);
   const port = await new Promise((done, fail) => {

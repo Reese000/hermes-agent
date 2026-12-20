@@ -39,6 +39,9 @@ function playwrightShells() {
   return found;
 }
 
+// GR20: GPU (d3d11) by default; HEADLESS_GL=swiftshader restores the old CPU arguments.
+const GL_ARGS = String(process.env.HEADLESS_GL||'').toLowerCase()==='swiftshader' ? ["--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"] : ["--use-angle=d3d11", "--enable-gpu", "--ignore-gpu-blocklist"];
+
 function chromePath() {
   const candidates = [process.env.CHROME_PATH, ...playwrightShells(), "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome", "/Applications/Chromium.app/Contents/MacOS/Chromium", "/usr/bin/google-chrome", "/usr/bin/google-chrome-stable", "/usr/bin/chromium", "/usr/bin/chromium-browser"].filter(Boolean);
   const playwright = join(homedir(), "Library/Caches/ms-playwright");
@@ -48,7 +51,7 @@ function chromePath() {
 
 async function browser(target, { width, height, scale, throttle, noWebgl }) {
   const profile = mkdtempSync(join(tmpdir(), "turn-check-"));
-  const chrome = spawn(chromePath(), ["--headless=new", "--remote-debugging-port=0", `--user-data-dir=${profile}`, "--no-first-run", "--no-default-browser-check", "--hide-scrollbars", "--allow-file-access-from-files", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist", "about:blank"]);
+  const chrome = spawn(chromePath(), ["--headless=new", "--remote-debugging-port=0", `--user-data-dir=${profile}`, "--no-first-run", "--no-default-browser-check", "--hide-scrollbars", "--allow-file-access-from-files", ...GL_ARGS, "about:blank"]);
   const port = await new Promise((done, fail) => {
     let text = "";
     const timer = setTimeout(() => fail(new Error("Chrome did not start")), 20000);
